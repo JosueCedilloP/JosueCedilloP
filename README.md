@@ -36,9 +36,8 @@ I'm a practical builder focused on designing clean backend systems, working with
 ### 🚀 Featured Projects
 
 * **[Auto-Parts BI & Inventory Dashboard (Power BI)](https://app.powerbi.com/view?r=eyJrIjoiYTk2NjJhMzYtN2U4MS00MGRjLTkwOWEtYjFlZjEzOTBhMTAzIiwidCI6ImNhY2E5MDExLTdiNmEtNDRkZS04NjFmLTA5NWEyY2E4ODNiNyIsImMiOjR9)** — End-to-end ETL in Power Query and interactive 3-view dashboard tracking 90,000+ inventory units, profit margins, and obsolete stock across 7 branches.
-* **Inventory Optimization Tool (Python)** — CLI application calculating ABC classification, Economic Order Quantity (EOQ), and Reorder Points with automated multi-sheet Excel reporting.
-* **Sales API (`sales_api`)** — Backend service featuring store-based database switching and native MongoDB `ObjectId` handling across Product, Sale, Detail, and Payment modules.
-* **Agente Banorte & Project GT (HackMTY)** — Rapid prototypes built under hackathon constraints focusing on automation and practical business solutions.
+
+*(More backend & AI projects coming soon as I push new repositories.)*
 
 ---
 
