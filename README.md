@@ -35,7 +35,7 @@ I'm a practical builder focused on designing clean backend systems, working with
 
 ### 🚀 Featured Projects
 * **[E-commerce ETL Pipeline & Analytics API](https://github.com/JosueCedilloP/ecommerce-etl)** — End-to-end ETL pipeline in Python with idempotent loading into a Dockerized PostgreSQL 16 database, analytical SQL views, and a FastAPI REST API with Swagger docs.
-* **[Auto-Parts BI & Inventory Dashboard (Power BI)](TU_ENLACE_AQUI)** — End-to-end ETL in Power Query and interactive 3-view dashboard tracking 90,000+ inventory units, profit margins, and obsolete stock across 7 branches.
+* **[Auto-Parts BI & Inventory Dashboard (Power BI)](https://app.powerbi.com/view?r=eyJrIjoiYTk2NjJhMzYtN2U4MS00MGRjLTkwOWEtYjFlZjEzOTBhMTAzIiwidCI6ImNhY2E5MDExLTdiNmEtNDRkZS04NjFmLTA5NWEyY2E4ODNiNyIsImMiOjR9)** — End-to-end ETL in Power Query and interactive 3-view dashboard tracking 90,000+ inventory units, profit margins, and obsolete stock across 7 branches.
 
 ---
 
